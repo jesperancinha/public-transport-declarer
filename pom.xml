@@ -20,26 +20,26 @@
     <properties>
         <java.version>25</java.version>
         <maven.compiler>3.5.1</maven.compiler>
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
+        <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
-        <maven-surefire-plugin.version>3.5.4</maven-surefire-plugin.version>
-        <maven-failsafe-plugin.version>3.5.4</maven-failsafe-plugin.version>
-        <maven-dependency-plugin.version>3.9.0</maven-dependency-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
+        <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
+        <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
         <maven-shade-plugin.version>3.4.1</maven-shade-plugin.version>
-        <build-helper-maven-plugin.version>3.6.1</build-helper-maven-plugin.version>
-        <native-maven-plugin.version>0.11.3</native-maven-plugin.version>
+        <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
+        <native-maven-plugin.version>1.1.21</native-maven-plugin.version>
 
         <spring-boot-maven-plugin.version>4.2.1</spring-boot-maven-plugin.version>
         <owasp.esapi>2.7.0.0</owasp.esapi>
 
         <openpdf.version>3.0.0</openpdf.version>
-        <kotlin.version>2.3.0</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <com.jsoizo.version>1.10.0</com.jsoizo.version>
 
         <junit-jupiter-api.version>6.0.2</junit-jupiter-api.version>
         <omni-coveragereporter-maven-plugin.version>0.4.5</omni-coveragereporter-maven-plugin.version>
-        <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
+        <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <arrow.version>2.2.1.1</arrow.version>
         <kotest.version>4.0.7</kotest.version>
         <kotest-assertions.version>6.0.7</kotest-assertions.version>
