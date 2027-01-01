@@ -35,7 +35,7 @@
 
         <openpdf.version>3.0.0</openpdf.version>
         <kotlin.version>2.5.0</kotlin.version>
-        <com.jsoizo.version>1.10.0</com.jsoizo.version>
+        <com.jsoizo.version>2.1.1</com.jsoizo.version>
 
         <junit-jupiter-api.version>6.0.2</junit-jupiter-api.version>
         <omni-coveragereporter-maven-plugin.version>0.4.5</omni-coveragereporter-maven-plugin.version>
